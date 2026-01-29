@@ -1,0 +1,10 @@
+2025-10-22T08:30:45.123Z [WARN]  (pid:1826 tid:1601) system=monitoring msg="High latency detected" latency_ms=500
+2025-10-22T08:30:47.011Z [WARN]  (pid:1826 tid:1601) system=monitoring msg="Network packet loss" loss_rate="5%"
+2025-10-22T08:32:54.548Z [WARN]  (pid:1826 tid:1608) system=monitoring msg="CPU throttling" temp=85C
+2025-10-22T08:32:54.565Z [WARN]  (pid:1826 tid:1608) system=monitoring msg="Memory pressure" free=256MB
+2025-10-22T08:35:18.713Z [WARN]  (pid:1826 tid:1612) system=monitoring msg="Disk I/O bottleneck" queue_depth=50
+2025-10-22T08:37:25.340Z [INFO]  (pid:1826 tid:1609) system=monitoring msg="Auto-scaling initiated"
+2025-10-22T08:39:06.778Z [INFO]  (pid:1826 tid:1615) system=monitoring msg="New instance launched"
+2025-10-22T08:39:06.778Z [INFO]  (pid:1826 tid:1615) system=monitoring msg="Load balancer updated"
+2025-10-22T08:40:03.203Z [WARN]  (pid:1826 tid:1601) system=monitoring msg="Cache hit ratio low" ratio="45%"
+2025-10-22T08:41:20.966Z [WARN]  (pid:1826 tid:1610) system=monitoring msg="Connection pool near limit" usage="90%"

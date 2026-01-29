@@ -1,0 +1,7 @@
+{
+  "users": [
+    {"id": "USR_9", "details": {"name": "Henry The Great", "age": 33}},
+    {"id": "USR_10", "details": {"name": "Isabella Smith", "age": 45}},
+    {"id": "USR_11", "details": {"name": "Jack, The Third", "age": 28}}
+  ]
+}

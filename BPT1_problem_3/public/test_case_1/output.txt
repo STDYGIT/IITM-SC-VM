@@ -1,0 +1,33 @@
+--- /opt/assets/file1.txt       2025-01-17 03:01:52.202603065 +0000
++++ /opt/assets/file2.txt       2025-01-17 03:01:52.194602167 +0000
+@@ -1,15 +1,15 @@
+ Amazon
+ Amur
+ Congo
++Danube
++Ganges
++Indus
+ Lena
+-Mackenzie
+-Mekong
+ Mississippi
+-Murray
+-Niger
+ Nile
+-Ob
+ Paraná
++Rhine
++Volga
+ Yangtze
+-Yellow
+ Yenisei
++Zambezi
+Amazon
+Amur
+Congo
+Lena
+Mississippi
+Nile
+Paraná
+Yangtze
+Yenisei

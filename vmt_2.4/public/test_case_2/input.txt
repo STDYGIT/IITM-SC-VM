@@ -1,0 +1,7 @@
+{
+  "users": [
+    {"id": 3, "details": {"name": "Charlie", "age": null}},
+    {"id": 4, "details": {"name": "", "age": 35}},
+    {"id": 5, "details": {"name": "David Smith", "age": "unknown"}}
+  ]
+}

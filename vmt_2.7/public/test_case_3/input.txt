@@ -1,0 +1,15 @@
+BEGIN TRANSACTION
+update balance=500.50
+ROLLBACK
+BEGIN TRANSACTION
+insert order_id="ORD-123"
+insert items=5
+update stock=-5
+ROLLBACK
+BEGIN TRANSACTION
+delete order_id="ORD-123"
+update stock=+5
+ROLLBACK
+BEGIN TRANSACTION
+insert log="cleanup complete"
+COMMIT

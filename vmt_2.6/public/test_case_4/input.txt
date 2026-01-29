@@ -1,0 +1,12 @@
+[email]
+smtp.server=mail.example.com
+smtp.port=587
+smtp.user=no-reply@example.com
+smtp.password=secret123!@#
+[queue]
+redis.host=localhost
+redis.port=6379
+redis.db=0
+[cache]
+memcached.servers=server1:11211,server2:11211
+memcached.timeout=5s

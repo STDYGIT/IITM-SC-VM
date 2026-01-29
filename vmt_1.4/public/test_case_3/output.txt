@@ -1,0 +1,29 @@
+>>> ls
+Makefile
+main.c
+utils.c
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 -c utils.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app
+>>> ls
+Makefile
+app
+main.c
+main.o
+utils.c
+utils.o
+>>> make clean
+rm -f *.o app
+>>> ls
+Makefile
+main.c
+utils.c
+>>> touch clean
+>>> make clean
+rm -f *.o app
+>>> ls
+Makefile
+clean
+main.c
+utils.c

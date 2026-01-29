@@ -1,0 +1,15 @@
+BEGIN TRANSACTION
+insert user="john@example.com"
+update points=100
+delete old_records=true
+COMMIT
+BEGIN TRANSACTION
+update status="premium"
+insert payment_id="abc123"
+ROLLBACK
+BEGIN TRANSACTION
+delete user="temp@test.com"
+ROLLBACK
+BEGIN TRANSACTION
+update role="admin"
+COMMIT

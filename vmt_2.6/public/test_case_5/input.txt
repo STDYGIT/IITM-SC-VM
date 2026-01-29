@@ -1,0 +1,14 @@
+[international]
+welcome.en=Hello World!
+welcome.es=¡Hola Mundo!
+welcome.fr=Bonjour le Monde!
+welcome.zh=你好世界！
+[numbers]
+pi=3.14159
+e=2.71828
+phi=1.61803
+[flags]
+debug=true
+verbose=yes
+testing=1
+production=false

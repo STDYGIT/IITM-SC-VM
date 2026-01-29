@@ -1,0 +1,4 @@
+file1.txt
+file2.txt hello
+subdir/file3.log
+subdir/file4.zip 2512

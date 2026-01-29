@@ -1,0 +1,8 @@
+{
+  "users": [
+    {"id": "emp-12", "details": {"name": "Kate O'Reilly, PhD.", "age": "25.5"}},
+    {"id": "emp-13", "details": {"name": "李华 (Li Hua)", "age": "thirty"}},
+    {"id": "emp-14", "details": {"name": "Mohammed Al-Sayed", "age": -1}},
+    {"id": "emp-15", "details": {"name": "Sarah Connor; Jr.", "age": null}}
+  ]
+}

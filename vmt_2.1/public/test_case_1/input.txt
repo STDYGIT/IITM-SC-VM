@@ -1,0 +1,37 @@
+2025-10-22T07:59:58.123Z [INFO]  (pid:1824 tid:1401) server=web-01 msg="Starting server" version=2.1.0 build=2025-10-22T07:58:00Z
+2025-10-22T08:00:00.007Z [INFO]  (pid:1824 tid:1401) server=web-01 msg="Listening on" address=0.0.0.0:8080
+2025-10-22T08:02:41.342Z [DEBUG] (pid:1824 tid:1408) conn=12 reqId=7a3f2b client=192.168.1.45 msg="Request received" method=GET path=/api/v1/status
+2025-10-22T08:02:41.355Z [INFO]  (pid:1824 tid:1408) conn=12 reqId=7a3f2b client=192.168.1.45 status=200 duration_ms=13
+2025-10-22T08:05:12.911Z [WARN]  (pid:1824 tid:1412) disk=/dev/sda1 usage=87% threshold=85% msg="Disk usage high"
+2025-10-22T08:07:03.120Z [INFO]  (pid:1824 tid:1409) conn=15 reqId=9c4d8e client=10.0.2.15 msg="User authenticated" user=alice auth_method=oauth
+2025-10-22T08:09:44.554Z [ERROR] (pid:1824 tid:1415) conn=18 reqId=c1b7fd client=203.0.113.12 msg="Upstream connection failed" upstream=auth-db:5432 error="connection refused"
+2025-10-22T08:09:44.554Z [ERROR] (pid:1824 tid:1415) conn=18 reqId=c1b7fd client=203.0.113.12 msg="Request failed" status=502
+2025-10-22T08:10:02.001Z [INFO]  (pid:1824 tid:1401) maintenance_task=log-rotate msg="Rotated log file" old=/var/log/app.log.1 new=/var/log/app.log
+2025-10-22T08:11:18.764Z [DEBUG] (pid:1824 tid:1410) cache key=session:3f9b value=[HIT] ttl_ms=2340
+2025-10-22T08:12:50.990Z [INFO]  (pid:1824 tid:1413) conn=22 reqId=ae12b4 client=198.51.100.10 msg="File uploaded" user=bob size_bytes=1048576 path=/uploads/2025/10/report.pdf
+2025-10-22T08:13:05.403Z [WARN]  (pid:1824 tid:1413) storage pool=fastssd msg="Write latency spike" p99_ms=512
+2025-10-22T08:14:32.210Z [ERROR] (pid:1824 tid:1416) conn=24 reqId=d4e6f2 client=192.0.2.7 msg="Unhandled exception in request handler"
+java.lang.RuntimeException: Failed to serialize response
+    at com.example.api.ResponseSerializer.serialize(ResponseSerializer.java:78)
+    at com.example.api.Handler.handle(Handler.java:142)
+    at com.example.server.Worker.run(Worker.java:58)
+Caused by: com.fasterxml.jackson.core.JsonGenerationException: Numeric overflow
+    at com.fasterxml.jackson.core.JsonGenerator._constructError(JsonGenerator.java:123)
+    at com.fasterxml.jackson.core.json.UTF8JsonGenerator.writeNumber(UTF8JsonGenerator.java:456)
+    ... 3 more
+2025-10-22T08:14:32.211Z [ERROR] (pid:1824 tid:1416) conn=24 reqId=d4e6f2 client=192.0.2.7 status=500
+2025-10-22T08:15:00.000Z [INFO]  (pid:1824 tid:1401) cron=cleanup-next msg="Scheduled cleanup started"
+2025-10-22T08:15:00.450Z [DEBUG] (pid:1824 tid:1420) cleanup removed=134 files reclaimed_mb=512
+2025-10-22T08:16:28.673Z [INFO]  (pid:1824 tid:1412) conn=27 reqId=f9a07c client=172.16.0.5 msg="Client connected" proto=HTTP/1.1
+2025-10-22T08:16:29.004Z [INFO]  (pid:1824 tid:1412) conn=27 reqId=f9a07c client=172.16.0.5 status=200 duration_ms=12 path=/api/v1/health
+2025-10-22T08:18:12.999Z [WARN]  (pid:1824 tid:1401) backup=nightly msg="Backup delayed" reason="High I/O" expected_start=02:00:00Z
+2025-10-22T08:20:45.214Z [INFO]  (pid:1824 tid:1417) conn=30 reqId=bb2e91 client=198.51.100.11 msg="Started long-running job" jobId=job-20251022-001
+2025-10-22T08:22:15.887Z [DEBUG] (pid:1824 tid:1417) jobId=job-20251022-001 progress=12% worker=task-7
+2025-10-22T08:25:50.003Z [ERROR] (pid:1824 tid:1422) conn=33 reqId=e3b9ad client=203.0.113.20 msg="Timeout waiting for downstream service" downstream=payment-gateway timeout_ms=30000
+2025-10-22T08:25:50.004Z [WARN]  (pid:1824 tid:1422) retry scheduled=1 conn=33 reqId=e3b9ad next_delay_ms=500
+2025-10-22T08:26:00.508Z [INFO]  (pid:1824 tid:1401) autoscaler msg="Scaled up" from=4 to=6 reason="CPU>75%"
+2025-10-22T08:30:00.000Z [INFO]  (pid:1824 tid:1401) metrics interval=5m cpu_avg=68.2 memory_mb=2148 request_rate_rps=12.4 error_rate_pct=1.9
+2025-10-22T08:32:11.334Z [INFO]  (pid:1824 tid:1417) conn=30 reqId=bb2e91 jobId=job-20251022-001 progress=100% status=COMPLETED duration_ms=716000
+2025-10-22T08:35:00.001Z [INFO]  (pid:1824 tid:1401) server=web-01 msg="Graceful shutdown initiated" reason="deploy"
+2025-10-22T08:35:05.200Z [INFO]  (pid:1824 tid:1401) server=web-01 msg="Draining connections" active_connections=3
+2025-10-22T08:35:10.534Z [INFO]  (pid:1824 tid:1401) server=web-01 msg="Shutdown complete" uptime=00:35:12

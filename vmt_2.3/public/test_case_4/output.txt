@@ -1,0 +1,4 @@
+Changed: allowed_ips (192.168.1.0/24,10.0.0.0/8 → 192.168.1.0/24,10.0.0.0/8,172.16.0.0/12)
+Changed: ssl_version (TLS1.2 → TLS1.3)
+Changed: max_attempts (3 → 5)
+Changed: lockout_time (300 → 600)

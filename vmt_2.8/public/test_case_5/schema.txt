@@ -1,0 +1,4 @@
+1,string
+2,int
+3,float
+4,string

@@ -1,0 +1,13 @@
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+B C D E F G H I J K L M N O P Q R S T U V W X Y
+C D E F G H I J K L M N O P Q R S T U V W X
+D E F G H I J K L M N O P Q R S T U V W
+E F G H I J K L M N O P Q R S T U V
+F G H I J K L M N O P Q R S T U
+G H I J K L M N O P Q R S T
+H I J K L M N O P Q R S
+I J K L M N O P Q R
+J K L M N O P Q
+K L M N O P
+L M N O
+M N

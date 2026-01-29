@@ -1,0 +1,19 @@
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 -c utils.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app
+>>> make
+make: 'app' is up to date.
+>>> touch main.c
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app
+>>> touch utils.c
+>>> make
+gcc -Wall -Werror -std=c99 -c utils.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app
+>>> touch main.c utils.c
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 -c utils.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app

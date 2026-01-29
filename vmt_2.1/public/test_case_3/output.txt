@@ -1,0 +1,3 @@
+INFO - 3
+WARN - 7
+ERROR - 0

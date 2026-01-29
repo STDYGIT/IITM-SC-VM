@@ -1,0 +1,5 @@
+ls
+make
+./app
+make clean
+ls

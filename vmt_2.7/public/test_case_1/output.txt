@@ -1,0 +1,4 @@
+BEGIN TRANSACTION
+insert id=1
+insert id=2
+COMMIT

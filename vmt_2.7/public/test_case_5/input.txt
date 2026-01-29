@@ -1,0 +1,33 @@
+BEGIN TRANSACTION
+-- User subscription update
+update user_id="usr_123"
+update plan="premium"
+update billing="monthly"
+COMMIT
+
+BEGIN TRANSACTION
+-- Failed payment
+insert error="payment_declined"
+update status="failed"
+-- Reverting changes
+update plan="basic"
+ROLLBACK
+
+BEGIN TRANSACTION
+-- Data migration
+insert batch_id="MIGR_001"
+insert status="processing"
+-- Error occurred
+insert error="timeout"
+ROLLBACK
+
+BEGIN TRANSACTION
+-- Cleanup
+delete temp_files=true
+delete cache=true
+-- Success
+insert status="cleaned"
+COMMIT
+
+BEGIN TRANSACTION
+ROLLBACK

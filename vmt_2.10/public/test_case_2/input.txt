@@ -1,0 +1,32 @@
+2
+Date,Time,TemperatureOutside,CustomerUUID,FlavorUUID,FlavorName,Scoops,Price
+2025-05-01,10:20,22.0,cust-31fd,FV-110,Pistachio,2,$5.00
+2025-05-01,11:10,23.1,cust-4f96,FV-107,Cookie Dough,3,$6.00
+2025-05-01,14:00,26.0,cust-5b3b,FV-102,Vanilla,2,$4.00
+2025-05-01,11:50,23.7,cust-2c67,FV-104,Blueberry,3,$6.50
+2025-05-01,16:45,28.0,cust-5d72,FV-108,Chocolate,2,$5.00
+2025-05-01,15:45,27.4,cust-79f6,FV-105,Mango,3,$6.00
+2025-05-01,13:15,25.2,cust-ef12,FV-104,Blueberry,2,$4.50
+2025-05-01,14:30,26.3,cust-e65f,FV-108,Chocolate,3,$6.00
+2025-05-01,13:10,25.4,cust-51eb,FV-106,Caramel,1,$2.50
+2025-05-01,11:48,23.9,cust-f873,FV-102,Vanilla,2,$4.00
+2025-05-01,14:40,26.5,cust-bc4d,FV-108,Chocolate,2,$5.00
+2025-05-01,14:22,26.1,cust-00a3,FV-108,Chocolate,1,$2.50
+2025-05-01,15:05,26.9,cust-d8ac,FV-106,Caramel,2,$5.00
+2025-05-01,17:45,28.3,cust-309a,FV-107,Cookie Dough,2,$5.00
+2025-05-01,14:20,26.5,cust-2b3a,FV-104,Blueberry,2,$4.50
+2025-05-01,12:00,24.3,cust-0c22,FV-105,Mango,1,$2.50
+2025-05-01,10:10,21.8,cust-a09b,FV-110,Pistachio,3,$7.00
+2025-05-01,12:40,24.6,cust-3017,FV-103,Strawberry,3,$6.00
+2025-05-01,10:55,22.8,cust-103b,FV-108,Chocolate,1,$2.50
+2025-05-01,17:10,28.7,cust-330e,FV-102,Vanilla,3,$6.00
+2025-05-01,14:25,26.4,cust-a113,FV-107,Cookie Dough,1,$2.50
+2025-05-01,15:15,26.7,cust-28fc,FV-105,Mango,2,$5.00
+2025-05-01,10:00,21.5,cust-191f,FV-108,Chocolate,1,$2.50
+2025-05-01,13:50,25.8,cust-7ee2,FV-105,Mango,3,$6.00
+2025-05-01,11:25,23.4,cust-7f99,FV-109,Coffee,2,$5.00
+2025-05-01,16:30,28.2,cust-8d6f,FV-104,Blueberry,2,$4.50
+2025-05-01,15:20,27.2,cust-f4da,FV-107,Cookie Dough,2,$5.00
+2025-05-01,11:15,23.2,cust-72c2,FV-107,Cookie Dough,2,$5.00
+2025-05-01,15:33,27.0,cust-71f5,FV-103,Strawberry,3,$6.00
+2025-05-01,12:20,24.2,cust-9f10,FV-109,Coffee,2,$5.00

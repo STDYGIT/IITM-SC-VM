@@ -1,0 +1,105 @@
+<footer id="footer" class="bg-primary py-3">
+      <div class="container-fluid container-sm">
+        <div class="h5 text-lighter">Contact Us</div>
+        <div class="row pt-2 pb-2">
+          <div class="col-sm-12 col-md-5 text-lighter">
+            <div class="d-flex footer-text">
+              <div style="flex-basis: 8%">
+                <img style="width: 1rem" src="assets/img/homepage/Footer%20icon-location.svg">
+              </div>
+              <div style="flex-basis: 90%">
+                IITM BS Degree Office, 3rd Floor, ICSR Building,<br>
+                IIT Madras, Chennai - 600036
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row pt-2 pb-2">
+          <div class="col-sm-12 col-md-5 text-lighter">
+            <div class="d-flex footer-text">
+              <div style="flex-basis: 8%">
+                <img style="width: 1rem" src="assets/img/homepage/Footer%20icon-phone.svg">
+              </div>
+              <div style="flex-basis: 90%">
+                8447748230 (Mon-Fri 9am-6pm)<br>
+                support@onlinedegree.iitm.ac.in
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row pt-2 pb-4 border-bottom justify-content-between">
+          <div class="col-sm-12 col-md-5 text-lighter">
+            <!-- <div class="d-flex footer-text mt-3">
+                        <div class="qr-image mr-3" style="height: 100px;width:100px;">
+                            <img src="assets/img/homepage/whatsappQR.jpeg" style="height: auto;width:100%;" alt="">
+                        </div>
+                        <div class="qr-text" style="flex-basis: 40%;margin-right: auto;align-self: center;">
+                            Scan QR code to chat
+                            with our WhatsApp bot
+                            +91 9840776800
+                        </div>
+                    </div> -->
+          </div>
+          <div class="d-none d-md-block col-md-6 text-lighter align-self-end">
+            <div class="d-flex justify-content-end footer-text">
+              View Site Map
+            </div>
+            <div class="d-flex justify-content-end">
+              <small>IIT Madras. All rights reserved.</small>
+            </div>
+          </div>
+          <div class="d-md-none footer-hidden col-md-12 pt-4">
+            <a class="text-decoration-none" href="https://www.facebook.com/iitmadrasbscdegree/" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-facebook.svg" alt="fb" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://instagram.com/iitmadras_bsc?utm_medium=copy_link" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-instagram.svg" alt="ig" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://twitter.com/iitm_bsc" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-twitter.svg" alt="tw" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://www.linkedin.com/company/iit-madras-online-degree-programme" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-linkedin.svg" alt="tw" style="width: 2rem">
+            </a>
+
+            <a class="text-decoration-none" href="https://wa.me/message/IVROM2UN7XIJL1" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer icon-whatsapp.svg" alt="tw" style="width: 2rem">
+            </a>
+          </div>
+        </div>
+        <div class="py-1 py-md-3 row justify-content-between">
+          <div class="d-none d-md-block col-md-6 pt-2">
+            <a class="text-decoration-none" href="https://www.facebook.com/iitmadrasbscdegree/" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-facebook.svg" alt="fb" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://instagram.com/iitmadras_bsc?utm_medium=copy_link" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-instagram.svg" alt="ig" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://twitter.com/iitm_bsc" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-twitter.svg" alt="tw" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://www.linkedin.com/company/iit-madras-online-degree-programme" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer%20icon-linkedin.svg" alt="tw" style="width: 2rem">
+            </a>
+            <a class="text-decoration-none" href="https://wa.me/message/IVROM2UN7XIJL1" target="_blank">
+              <img class="mr-1" src="assets/img/homepage/Footer icon-whatsapp.svg" alt="tw" style="width: 2rem">
+            </a>
+          </div>
+          <div class="col-sm-12 col-md-6 d-md-none footer-hidden footer-text-small text-lighter">
+            <div class="d-flex justify-content-md-end footer-text">
+              View Site Map
+            </div>
+            <div class="d-flex justify-content-md-end">
+              <small>IIT Madras. All rights reserved.</small>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 d-flex justify-content-md-end">
+            <div class="text-lighter">
+              <span class="footerLinks footer-text" url="privacy_policy.html" style="cursor: pointer">Privacy Policy</span>
+              |
+              <span class="footerLinks footer-text" url="tos.html" style="cursor: pointer">Terms of Service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>

@@ -1,0 +1,10 @@
+2025-10-22T09:00:33.123Z [INFO]  (pid:1828 tid:1801) app=payment msg="Transaction started" id="tx_123"
+2025-10-22T09:00:35.015Z [INFO]  (pid:1828 tid:1801) app=payment msg="Payment processing" amount="$500"
+2025-10-22T09:00:36.754Z [WARN]  (pid:1828 tid:1808) app=payment msg="High amount transaction" amount="$50000"
+2025-10-22T09:00:37.775Z [ERROR] (pid:1828 tid:1808) app=payment msg="Insufficient funds" account="user_123"
+2025-10-22T09:00:38.515Z [INFO]  (pid:1828 tid:1812) app=payment msg="Transaction started" id="tx_124"
+2025-10-22T09:00:39.560Z [ERROR] (pid:1828 tid:1809) app=payment msg="Card declined" reason="expired"
+2025-10-22T09:00:40.990Z [WARN]  (pid:1828 tid:1815) app=payment msg="Retry attempt" count=3
+2025-10-22T09:00:41.990Z [ERROR] (pid:1828 tid:1815) app=payment msg="Transaction failed" id="tx_124"
+2025-10-22T09:00:42.405Z [INFO]  (pid:1828 tid:1801) app=payment msg="Daily summary" total_transactions=150
+2025-10-22T09:00:43.168Z [INFO]  (pid:1828 tid:1810) app=payment msg="System shutdown" reason="maintenance"

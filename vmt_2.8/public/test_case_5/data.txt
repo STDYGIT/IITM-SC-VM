@@ -1,0 +1,4 @@
+name,123,4.56,value
+"",456,7.89,empty-name
+name,"",0.12,empty-int
+name,789,"",empty-float

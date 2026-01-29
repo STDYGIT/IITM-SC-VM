@@ -1,0 +1,13 @@
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 -c utils.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app
+>>> rm main.o utils.o
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 -c utils.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app
+>>> rm main.o
+>>> make
+gcc -Wall -Werror -std=c99 -c main.c
+gcc -Wall -Werror -std=c99 main.o utils.o -o app

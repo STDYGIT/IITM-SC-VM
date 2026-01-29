@@ -1,0 +1,3 @@
+<h1>Welcome</h1>
+<a href="https://diploma.iitm.ac.in/">IITM Diploma Programme</a>
+<a href="https://onlinedegree.iitm.ac.in/">IITM BS Degree Programme</a>

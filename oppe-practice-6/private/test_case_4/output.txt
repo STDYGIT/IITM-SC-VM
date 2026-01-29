@@ -1,0 +1,4 @@
+academics.html
+admissions.html
+faq.html
+aboutIITM.html

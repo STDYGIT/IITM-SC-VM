@@ -1,0 +1,8 @@
+BEGIN TRANSACTION
+insert user="john@example.com"
+update points=100
+delete old_records=true
+COMMIT
+BEGIN TRANSACTION
+update role="admin"
+COMMIT

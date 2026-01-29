@@ -1,0 +1,5 @@
+admin 401 3
+admin 500 1
+guest 403 2
+support 403 1
+user123 429 3

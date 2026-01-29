@@ -1,0 +1,4 @@
+Row 2: column 3 invalid int (value=null)
+Row 3: column 2 invalid float (value=test")
+Row 3: column 3 invalid int (value=3.45)
+Row 4: column 3 invalid int (value=0xFF)

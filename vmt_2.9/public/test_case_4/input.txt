@@ -1,0 +1,10 @@
+2025-10-22 11:00:01 apiuser1 GET /api/data 429
+2025-10-22 11:00:02 apiuser1 GET /api/users 429
+2025-10-22 11:00:03 apiuser1 GET /api/stats 429
+2025-10-22 11:00:04 apiuser1 GET /api/logs 429
+2025-10-22 11:00:05 apiuser1 GET /api/metrics 429
+2025-10-22 11:00:06 webuser1 POST /upload 413
+2025-10-22 11:00:07 webuser1 POST /import 413
+2025-10-22 11:00:08 webuser2 GET /download 403
+2025-10-22 11:00:09 webuser2 GET /export 403
+2025-10-22 11:00:10 system GET /health 503

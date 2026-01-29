@@ -1,0 +1,52 @@
+------------------- Sed output: -------------------
+FlavorName,Scoops,Price
+Pistachio,2,5.00
+Cookie Dough,3,6.00
+Vanilla,2,4.00
+Blueberry,3,6.50
+Chocolate,2,5.00
+Mango,3,6.00
+Blueberry,2,4.50
+Chocolate,3,6.00
+Caramel,1,2.50
+Vanilla,2,4.00
+Chocolate,2,5.00
+Chocolate,1,2.50
+Caramel,2,5.00
+Cookie Dough,2,5.00
+Blueberry,2,4.50
+Mango,1,2.50
+Pistachio,3,7.00
+Strawberry,3,6.00
+Chocolate,1,2.50
+Vanilla,3,6.00
+Cookie Dough,1,2.50
+Mango,2,5.00
+Chocolate,1,2.50
+Mango,3,6.00
+Coffee,2,5.00
+Blueberry,2,4.50
+Cookie Dough,2,5.00
+Cookie Dough,2,5.00
+Strawberry,3,6.00
+Coffee,2,5.00
+------------------- Awk output: -------------------
+Blueberry,20,2.25
+Caramel,7.5,1.5
+Chocolate,23.5,1.66667
+Coffee,10,2
+Cookie Dough,23.5,2
+Mango,19.5,2.25
+Pistachio,12,2.5
+Strawberry,12,3
+Vanilla,14,2.33333
+------------------- Sorted output: -------------------
+Chocolate,23.5,1.66667
+Cookie Dough,23.5,2
+Blueberry,20,2.25
+Mango,19.5,2.25
+Vanilla,14,2.33333
+Pistachio,12,2.5
+Strawberry,12,3
+Coffee,10,2
+Caramel,7.5,1.5

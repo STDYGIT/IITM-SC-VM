@@ -1,0 +1,10 @@
+2025-10-22 10:45:01 customer1 POST /checkout 402
+2025-10-22 10:45:05 customer1 POST /payment 402
+2025-10-22 10:45:10 customer2 POST /subscribe 402
+2025-10-22 10:45:12 customer3 GET /premium 402
+2025-10-22 10:45:15 customer1 POST /order 400
+2025-10-22 10:45:20 customer2 POST /register 400
+2025-10-22 10:45:25 customer3 GET /account 401
+2025-10-22 10:45:30 customer1 GET /history 404
+2025-10-22 10:45:35 customer2 GET /download 404
+2025-10-22 10:45:40 customer3 POST /upload 413

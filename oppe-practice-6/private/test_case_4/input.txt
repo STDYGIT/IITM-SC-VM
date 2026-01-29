@@ -1,0 +1,68 @@
+<div class="container-fluid container-md mt-3 mb-5 pt-4">
+        <h2 class="display-4 text-dark">Learn More Details</h2>
+        <div class="row justify-content-lg-around justify-content-md-start">
+            <div class="col-sm-12 col-md-6 col-lg-4 pt-1 pb-1">
+                <a href="academics.html" class="text-decoration-none" style="cursor: pointer">
+                    <div class="bg-light pt-2 pb-2 pr-2 pl-2">
+                        <div class="d-flex flex-column justify-content-around">
+                            <div class="d-flex justify-content-between mb-1 mt-1">
+                                <div class="h4 mb-0 text-secondary font-weight-600">Academics</div>
+                                <div class="expand" style="width: 1rem;">
+                                    <img src="assets/img/homepage/arrows-right-gold.svg">
+                                </div>
+                            </div>
+                            <div class="text-gray mb-1 mt-1 font-weight-500">
+                                <small>Programs, Terms, Course Structure, Syllabus, Instructors, Exam Cities</small>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-4 pt-1 pb-1">
+                <a href="admissions.html" class="text-decoration-none" style="cursor: pointer">
+                    <div class="bg-light pt-2 pb-2 pr-2 pl-2">
+                        <div class="d-flex flex-column justify-content-around">
+                            <div class="d-flex justify-content-between mb-1 mt-1">
+                                <div class="h4 font-weight-600 mb-0 text-secondary">Admissions</div>
+                                <div class="expand" style="width: 1rem;">
+                                    <img src="assets/img/homepage/arrows-right-gold.svg">
+                                </div>
+                            </div>
+                            <div class="text-gray mb-1 mt-1 font-weight-500">
+                                <small>Eligibility, Qualification Process, Fees, Important Dates</small>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-4 pt-1 pb-1">
+                <div class="h-100 d-flex flex-column justify-content-between">
+                    <div class="pb-1">
+                        <a href="faq.html" class="text-decoration-none" style="cursor: pointer">
+                            <div class="bg-light pt-1 pb-1 pr-2 pl-2">
+                                <div class="d-flex justify-content-between mb-1 mt-1">
+                                    <div class="h4 mb-0 text-secondary font-weight-600">FAQ</div>
+                                    <div class="expand" style="width: 1rem;">
+                                        <img src="assets/img/homepage/arrows-right-gold.svg">
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="pt-1">
+                        <a href="aboutIITM.html" class="text-decoration-none" style="cursor: pointer">
+                            <div class="bg-light pt-1 pb-1 pr-2 pl-2">
+                                <div class="d-flex justify-content-between mb-1 mt-1">
+                                    <div class="h4 mb-0 text-secondary font-weight-600">About IITM
+                                    </div>
+                                    <div class="expand" style="width: 1rem;">
+                                        <img src="assets/img/homepage/arrows-right-gold.svg">
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>

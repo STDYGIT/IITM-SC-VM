@@ -1,0 +1,3 @@
+BEGIN TRANSACTION
+insert log="cleanup complete"
+COMMIT

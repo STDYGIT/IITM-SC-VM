@@ -1,0 +1,10 @@
+2025-10-22T08:45:12.123Z [INFO]  (pid:1827 tid:1701) security=audit msg="Login successful" user="admin"
+2025-10-22T08:45:14.013Z [INFO]  (pid:1827 tid:1701) security=audit msg="Permission granted" resource="/admin"
+2025-10-22T08:47:25.651Z [INFO]  (pid:1827 tid:1708) security=audit msg="Config updated" change="firewall rules"
+2025-10-22T08:47:25.670Z [WARN]  (pid:1827 tid:1708) security=audit msg="Failed login attempt" ip="192.168.1.100"
+2025-10-22T08:49:51.614Z [WARN]  (pid:1827 tid:1712) security=audit msg="Multiple failed logins" ip="192.168.1.100" count=5
+2025-10-22T08:51:36.450Z [ERROR] (pid:1827 tid:1709) security=audit msg="Unauthorized access" endpoint="/admin/users"
+2025-10-22T08:53:17.889Z [ERROR] (pid:1827 tid:1715) security=audit msg="SQL injection attempt" ip="192.168.1.100"
+2025-10-22T08:53:17.889Z [ERROR] (pid:1827 tid:1715) security=audit msg="Account locked" user="suspicious_user"
+2025-10-22T08:54:04.304Z [WARN]  (pid:1827 tid:1701) security=audit msg="Password expired" user="john_doe"
+2025-10-22T08:55:21.067Z [INFO]  (pid:1827 tid:1710) security=audit msg="Session timeout" user="guest"

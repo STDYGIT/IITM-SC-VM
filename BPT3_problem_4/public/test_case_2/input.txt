@@ -1,0 +1,4 @@
+dir1/dir2/dir3/hello world
+dir1/dir4/dirxyz/secret.txt
+dir7/dir2/dir1/README.md # README
+.env

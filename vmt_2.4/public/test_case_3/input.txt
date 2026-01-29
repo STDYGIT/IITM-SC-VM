@@ -1,0 +1,7 @@
+{
+  "users": [
+    {"id": 6, "details": {"name": "Emma O'Brien", "age": 27, "city": "New York"}},
+    {"id": 7, "details": {"name": "Frank, Jr.", "age": 32, "active": true}},
+    {"id": 8, "details": {"name": "Grace Lee-Wang", "age": 29, "role": "admin"}}
+  ]
+}

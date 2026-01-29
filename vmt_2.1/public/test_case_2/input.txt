@@ -1,0 +1,10 @@
+2025-10-22T08:15:23.123Z [ERROR] (pid:1825 tid:1501) server=web-02 msg="Database connection failed" error="Connection timeout"
+2025-10-22T08:15:25.009Z [ERROR] (pid:1825 tid:1501) server=web-02 msg="Server startup failed" reason="Database unavailable"
+2025-10-22T08:17:33.445Z [ERROR] (pid:1825 tid:1508) server=web-02 msg="Configuration load failed" path="/etc/config.json"
+2025-10-22T08:17:33.460Z [WARN]  (pid:1825 tid:1508) server=web-02 msg="Fallback configuration loaded"
+2025-10-22T08:19:45.812Z [WARN]  (pid:1825 tid:1512) memory=heap usage=92% threshold=90% msg="Memory usage high"
+2025-10-22T08:21:14.230Z [INFO]  (pid:1825 tid:1509) server=web-02 msg="Recovery attempt started"
+2025-10-22T08:23:55.667Z [ERROR] (pid:1825 tid:1515) server=web-02 msg="Recovery failed" attempt=1
+2025-10-22T08:23:55.667Z [ERROR] (pid:1825 tid:1515) server=web-02 msg="System shutting down" status="emergency"
+2025-10-22T08:24:02.102Z [INFO]  (pid:1825 tid:1501) server=web-02 msg="Backup initiated"
+2025-10-22T08:25:19.865Z [INFO]  (pid:1825 tid:1510) server=web-02 msg="Backup completed"

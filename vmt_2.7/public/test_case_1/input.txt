@@ -1,0 +1,7 @@
+BEGIN TRANSACTION
+insert id=1
+insert id=2
+COMMIT
+BEGIN TRANSACTION
+insert id=3
+ROLLBACK

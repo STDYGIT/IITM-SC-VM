@@ -1,0 +1,11 @@
+application:
+  name: My Complex App
+  version: 2.1.0-beta
+  description: A test application with special chars: @#$%^&*
+logging:
+  level: DEBUG
+  file: /var/log/app.log
+  max_size: 100MB
+modules:
+  mod1: enabled
+  mod2: disabled

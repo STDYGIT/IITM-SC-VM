@@ -1,0 +1,2 @@
+Changed: DB_HOST (localhost → db.example.com)
+Changed: DB_NAME (myapp → myapp_prod)

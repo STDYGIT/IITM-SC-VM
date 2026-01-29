@@ -1,0 +1,13 @@
+bad.txt
+Alice:1a2b3c
+Bob:4d5e6f
+Charlie:7a8b9c
+David:abc123
+Eve:abcdef
+Frank:123456
+Grace:789abc
+Heidi:1a1b1c
+Ivan:abcabc
+Judy:456def
+InvalidLine
+Mallory:zzz111

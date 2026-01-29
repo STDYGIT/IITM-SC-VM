@@ -1,0 +1,8 @@
+Row 2: column 1 invalid int (value=one)
+Row 2: column 2 invalid int (value=two)
+Row 2: column 3 invalid int (value=three)
+Row 2: column 4 invalid int (value=four)
+Row 4: column 1 invalid int (value=1.5)
+Row 4: column 2 invalid int (value=2.5)
+Row 4: column 3 invalid int (value=3.5)
+Row 4: column 4 invalid int (value=4.5)

@@ -1,0 +1,2 @@
+https://app.onlinedegree.iitm.ac.in/auth/login?apply_qualifier=true
+https://diploma.iitm.ac.in/

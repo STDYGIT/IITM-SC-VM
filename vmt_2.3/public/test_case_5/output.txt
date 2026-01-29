@@ -1,0 +1,4 @@
+Changed: log.level (INFO → DEBUG)
+Changed: log.format (json → text)
+Changed: log.max_size (100MB → 50MB)
+Changed: log.backups (5 → 10)

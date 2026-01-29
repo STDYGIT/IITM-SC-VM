@@ -1,0 +1,9 @@
+api-client 429 2
+batch-job 500 2
+mobile-app 401 2
+mobile-app 403 1
+mobile-app 408 1
+monitoring 503 1
+web-client 401 1
+web-client 403 1
+web-client 413 1

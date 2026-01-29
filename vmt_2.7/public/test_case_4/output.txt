@@ -1,0 +1,5 @@
+BEGIN TRANSACTION
+update account_id=123
+update balance=-50.00
+insert transaction_id="TX789"
+COMMIT

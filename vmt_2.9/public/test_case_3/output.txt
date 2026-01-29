@@ -1,0 +1,9 @@
+customer1 400 1
+customer1 402 2
+customer1 404 1
+customer2 400 1
+customer2 402 1
+customer2 404 1
+customer3 401 1
+customer3 402 1
+customer3 413 1

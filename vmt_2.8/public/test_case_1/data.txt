@@ -1,0 +1,3 @@
+Alice,25,4.3
+Bob,thirty,5.1
+Charlie,22,NaN

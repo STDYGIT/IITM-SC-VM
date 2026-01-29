@@ -1,0 +1,8 @@
+ls
+make
+ls
+make clean
+ls
+touch clean
+make clean
+ls

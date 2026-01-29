@@ -1,0 +1,4 @@
+Changed: SMTP_SERVER (smtp.company.com → mail.company.com)
+Changed: SMTP_PORT (587 → 465)
+Changed: SMTP_USER (noreply@company.com → notifications@company.com)
+Changed: SMTP_PASS (pass123 → newpass456)

@@ -1,0 +1,8 @@
+make
+make
+touch main.c
+make
+touch utils.c
+make
+touch *.c
+make

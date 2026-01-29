@@ -1,0 +1,6 @@
+hello,1.23,456
+world,2.34,null
+"comma,test",3.45,789
+"quoted ""value""",4.56,0xFF
+multi
+line,5.67,-123

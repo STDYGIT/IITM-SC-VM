@@ -1,0 +1,10 @@
+BEGIN TRANSACTION
+update user_id="usr_123"
+update plan="premium"
+update billing="monthly"
+COMMIT
+BEGIN TRANSACTION
+delete temp_files=true
+delete cache=true
+insert status="cleaned"
+COMMIT

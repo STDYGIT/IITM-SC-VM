@@ -1,0 +1,26 @@
+<div>
+    <p class="text-primary font-weight-600 pt-0 pb-0 mb-0">
+        DEGREE PROGRAM
+    </p>
+    <h5 class="text-dark mt-0 pt-0">BS in Data Science and Applications</h5>
+    <p>Content taught by experienced IIT Madras faculty and industry experts that can be accessed by learners from anywhere with options to exit earlier.</p>
+    
+    <a href="https://app.onlinedegree.iitm.ac.in/auth/login?apply_qualifier=true" target="_blank">
+        <button class="btn btn-outline-dark p-1" style="font-size: 12px;letter-spacing: 0px;">
+            APPLY NOW
+        </button>
+    </a>
+    
+    <hr style="margin-top: 25px;">
+    <p class="font-weight-600 pb-0 mb-0" style="color: rgb(15, 108, 164); margin-top: -12px; --darkreader-inline-color:#34a7ec;" data-darkreader-inline-color="">
+        DIPLOMA PROGRAM
+    </p>
+    <h5 class="text-dark mt-0 pt-0">Diploma in Programming / Diploma in Data Science</h5>
+    <p>Open to anyone who has completed any UG or at least two years of any UG education.</p>
+    <a href="https://diploma.iitm.ac.in/" target="_blank">
+        <button class="btn btn-outline-dark p-1" style="font-size: 12px;letter-spacing: 0px;">
+            GO TO DIPLOMA WEBSITE
+        </button>
+    </a>
+    
+</div>

@@ -1,0 +1,2 @@
+Row 2: column 2 invalid int (value=thirty)
+Row 3: column 3 invalid float (value=NaN)

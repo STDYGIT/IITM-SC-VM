@@ -1,0 +1,9 @@
+data/file1.txt
+data/subdir/file3.log
+---
+data:
+file2.txt
+subdir
+
+data/subdir:
+file4.zip

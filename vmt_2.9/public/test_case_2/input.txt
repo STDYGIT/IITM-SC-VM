@@ -1,0 +1,10 @@
+2025-10-22 10:30:01 admin GET /admin/users 401
+2025-10-22 10:30:05 admin POST /admin/settings 401
+2025-10-22 10:30:10 admin GET /admin/logs 401
+2025-10-22 10:30:12 support GET /tickets 403
+2025-10-22 10:30:15 guest GET /profile 403
+2025-10-22 10:30:20 guest POST /settings 403
+2025-10-22 10:30:25 user123 GET /api/v1 429
+2025-10-22 10:30:30 user123 GET /api/v2 429
+2025-10-22 10:30:35 user123 GET /api/v3 429
+2025-10-22 10:30:40 admin GET /admin/backup 500

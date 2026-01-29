@@ -1,0 +1,5 @@
+CHANGED: 1,John,100 → 1,Ian,85
+CHANGED: 2,Jane,0 → 2,Jack,95
+CHANGED: 3,James,-5 → 3,Karen,79
+CHANGED: 4,Janet,150 → 4,Liam,88
+DELETED: 5,Joseph,abc

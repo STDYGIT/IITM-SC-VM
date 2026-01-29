@@ -1,0 +1,19 @@
+BEGIN TRANSACTION
+# User registration
+insert email="test@example.com"
+insert name="Test User"
+ROLLBACK
+BEGIN TRANSACTION
+# Payment processing
+update account_id=123
+update balance=-50.00
+insert transaction_id="TX789"
+COMMIT
+BEGIN TRANSACTION
+# Comment update
+delete comment_id=456
+insert audit_log="deleted by admin"
+ROLLBACK
+# Empty transaction
+BEGIN TRANSACTION
+ROLLBACK

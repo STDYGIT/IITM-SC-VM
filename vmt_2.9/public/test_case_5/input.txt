@@ -1,0 +1,12 @@
+2025-10-22 11:15:01 mobile-app GET /v1/auth 401
+2025-10-22 11:15:05 mobile-app GET /v1/refresh 401
+2025-10-22 11:15:10 web-client POST /v2/login 401
+2025-10-22 11:15:15 mobile-app GET /v1/profile 403
+2025-10-22 11:15:20 web-client GET /v2/admin 403
+2025-10-22 11:15:25 api-client GET /v3/data 429
+2025-10-22 11:15:30 api-client GET /v3/stats 429
+2025-10-22 11:15:35 batch-job POST /v1/process 500
+2025-10-22 11:15:40 batch-job POST /v1/cleanup 500
+2025-10-22 11:15:45 monitoring GET /health 503
+2025-10-22 11:15:50 mobile-app GET /v1/sync 408
+2025-10-22 11:15:55 web-client POST /v2/upload 413

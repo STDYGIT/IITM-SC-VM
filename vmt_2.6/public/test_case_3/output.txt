@@ -1,0 +1,13 @@
+paths:
+  base: /opt/app
+  data: /var/lib/app/data
+  temp: /tmp/app
+  logs: /var/log/app
+security:
+  ssl: true
+  cert: /etc/ssl/cert.pem
+  key: /etc/ssl/key.pem
+timeouts:
+  connect: 30s
+  read: 60s
+  write: 60s

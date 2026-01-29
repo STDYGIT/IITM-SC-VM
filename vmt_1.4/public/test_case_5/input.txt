@@ -1,0 +1,23 @@
+make
+ls -1
+./app
+rm app
+make
+rm *.o
+make
+rm main.o
+make
+rm utils.o
+make
+touch utils.c
+make
+touch main.c
+make
+touch main.c
+touch utils.c
+make
+ls -1
+make clean
+ls -1
+touch clean
+make clean

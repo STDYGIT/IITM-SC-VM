@@ -1,0 +1,3 @@
+Name: Charlie, Email: charlie@example.com, Phone: +91-XXXXXXXX08
+Name: David, Email: david@gmail.com, Phone: (91) XXXXXXXX91
+Name: Eva, Email: eva@company.com, Phone: 91.XXXXXXXX10
